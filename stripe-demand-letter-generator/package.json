@@ -10,7 +10,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "nodemailer": "^7.0.3",
+    "nodemailer": "^8.0.5",
     "pdfkit": "^0.17.1"
   }
 }
