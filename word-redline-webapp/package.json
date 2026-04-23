@@ -24,7 +24,7 @@
     "docx": "^8.5.0",
     "pizzip": "^3.1.4",
     "xmldom": "^0.6.0",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "mammoth": "^1.6.0"
   },
   "devDependencies": {
